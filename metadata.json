@@ -1,0 +1,5 @@
+{
+  "name": "HireSure Employer Portal",
+  "description": "A decentralized identity management portal for employers to issue verifiable credentials to workers, featuring file uploads and blockchain audit logging.",
+  "requestFramePermissions": []
+}
